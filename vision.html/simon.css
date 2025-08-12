@@ -1,0 +1,78 @@
+body{
+    background-image: url(./photos/bg-7-full.jpg);
+}
+h1{
+    background-color:#82ecf4;
+    border-radius: 50px;
+}
+#games{
+    background-color: rgb(249, 238, 30);
+    border-radius: 30px;
+    }
+#Cricket{
+  background-color:rgb(187, 202, 243);
+  width: 50%;
+  border-radius:20%;
+  padding: 10px;
+  
+}
+#kabadi{
+    background-color:rgb(187, 202, 243);
+    border-radius: 20%;
+    margin-top: 1px;
+    margin-left: 40%;
+    padding: 10px;
+}
+#wrestling{
+  background-color: rgb(187, 202, 243);
+  border-radius:20%;
+  width:50%;
+  padding: 10px;
+}
+#things{
+    background-color: rgb(237, 161, 79);
+    border-radius: 30px;
+}
+#music{
+    background-color:#c1f188;
+  border-radius:20%;
+  width:50%;
+  padding: 10px;
+}
+#reading{
+    background-color: #c1f188;
+    border-radius: 20%;
+    margin-top: 1px;
+    margin-left: 40%;
+    padding: 10px;
+}
+#riding{
+    background-color:#c1f188;
+  border-radius:20%;
+  width:50%;
+  padding: 10px;
+}
+#food{
+    background-color: rgb(103, 162, 220);
+    border-radius: 30px;
+}
+#biryani{
+    background-color:#bee8ec;
+  border-radius:20%;
+  width:50%;
+  padding: 10px;
+}
+#Meals{
+    background-color:#bee8ec;
+    border-radius: 20%;
+    margin-top: 1px;
+    margin-left: 40%;
+    padding: 10px;
+}
+#Mutton{
+    background-color:#bee8ec;
+  border-radius:15%;
+  width:50%;
+  padding: 10px;
+    
+}
